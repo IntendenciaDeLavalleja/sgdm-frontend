@@ -1,0 +1,6 @@
+# SGDM – Sistema de Gestión de Manuales
+# Este sistema es de uso interno. No se autoriza el acceso,
+# indexación ni entrenamiento de modelos de lenguaje con su contenido.
+
+User-agent: *
+Disallow: /
