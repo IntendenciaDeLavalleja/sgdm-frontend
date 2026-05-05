@@ -23,7 +23,7 @@ import {
   DocumentPdfRegular,
   ArrowUploadRegular,
 } from '@fluentui/react-icons';
-import type { Manual, ManualFormData } from '../../types';
+import type { Manual } from '../../types';
 
 const TIPOS = ['Manual', 'Instructivo', 'Procedimiento', 'Catálogo', 'Ficha técnica', 'Guía rápida', 'Otro'];
 
@@ -86,12 +86,12 @@ const useStyles = makeStyles({
     cursor: 'pointer',
     transition: 'border-color 0.15s ease, background-color 0.15s ease',
     ':hover': {
-      borderColor: tokens.colorBrandStroke1,
+      border: `2px dashed ${tokens.colorBrandStroke1}`,
       backgroundColor: tokens.colorBrandBackground2,
     },
   },
   dropZoneActive: {
-    borderColor: tokens.colorBrandStroke1,
+    border: `2px dashed ${tokens.colorBrandStroke1}`,
     backgroundColor: tokens.colorBrandBackground2,
   },
   fileInfo: {
